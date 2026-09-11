@@ -51,10 +51,24 @@ Comming soon:
 
 ### My Links
 
+<table>
+  <tbody>
+    <tr>
+      <td>My other repo:<br>
+        <a href="https://github.com/Omegapy"><img width="25" height="25" src="https://github.com/user-attachments/assets/7c1504a3-6c70-4995-bc66-3ead8e283db7" alt="Omega.py logo"></a><a href="https://github.com/Omegapy"><img height="30" src="https://github.com/user-attachments/assets/6dc5747e-ec3d-4ca8-9059-e59b5e3476a1" alt="Omaga.py GitHub">
+      </a>
+      </td>
+      <td><b>My blog:<br>
+        <a href="https://www.alexomegapy.com"><img width="27" height="27" src="https://github.com/user-attachments/assets/9ba69bc9-073d-448e-b263-22fe6b854f8b" alt="My logo" ></a><a href="https://www.alexomegapy.com"><img height="30" src="https://img.shields.io/badge/Code%20Chronicles%20%7C%20Omegapy-0D1117?style=for-the-badge" alt="Code Chronicles | Omegapy" alt="My Blog on my personel website"></a>
+        <a href="https://medium.com/@alex.omegapy)"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="My Blog on Medium"></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+#### Other Links
+
 <p align="left">
-<a href="https://github.com/AngryOwlAI/"><img width="25" height="25" src="https://github.com/user-attachments/assets/ef169f03-2a25-4737-95e8-9b6a85491c9c" alt="AngryOwlAI logo"><img height="30" src="https://img.shields.io/badge/AngryOwlAI-0D1117?style=for-the-badge" alt="AngryOwlAI GitHub organization"></a>
-<a href="https://www.alexomegapy.com"><img height="30" src="https://raw.githubusercontent.com/Omegapy/My-Academics-Portfolio/main/assets/branding/code-chronicles-omegapy-shield.gif" alt="Code Chronicles | Omegapy"></a>
-<a href="https://medium.com/@alex.omegapy"><img height="30" src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 <a href="https://x.com/AlexOmegapy"><img height="30" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 <a href="https://www.youtube.com/@AngryOwl-AI"><img height="30" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://www.facebook.com/profile.php?id=100089638857137"><img height="30" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
