@@ -49,8 +49,7 @@ Comming soon:
 
 ---
 
-###<img width="2172" height="724" alt="The-AEther-Flow" src="https://github.com/user-attachments/assets/aac9e81a-321f-4952-9e84-10a8c41555dc" />
- My Links
+### My Links
 
 <p align="left">
 <a href="https://github.com/AngryOwlAI/"><img width="25" height="25" src="https://github.com/user-attachments/assets/ef169f03-2a25-4737-95e8-9b6a85491c9c" alt="AngryOwlAI logo"><img height="30" src="https://img.shields.io/badge/AngryOwlAI-0D1117?style=for-the-badge" alt="AngryOwlAI GitHub organization"></a>
