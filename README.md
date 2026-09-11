@@ -20,10 +20,10 @@
 ## Projects 
 
 > <br>
-> <img width="724" height="241" alt="readme-banner" src="https://github.com/user-attachments/assets/7e79754c-dda5-43fb-8922-28e1f3a226b0""/>
+> <img width="724" height="241" alt="readme-banner The-AEther-Flow" src="https://github.com/user-attachments/assets/aac9e81a-321f-4952-9e84-10a8c41555dc"/>
 > <br>
 > 
-> [The Æther-Flow Interpretation of Relativity](https://github.com/AngryOwlAI/The-AEther-Flow_v0)  
+> [The Æther-Flow Interpretation of Relativity]()  
 >The Æther Research Program is a dual physics-and-AI research project.  
 The physics track studies whether ordinary general relativity can be interpreted, and eventually derived, from a deeper four-dimensional Æther / Æther-flow ontology. The current public benchmark keeps GR exactly at observable scale. A first-principles derivation of GR from the ontology remains open.  
 The AI research-agent track develops and tests a human-scaffolded research-agent system for theoretical physics. The AI system is not a new LLM. It is a research workflow: agent roles, routing rules, claim gates, manuscript tools, negative-result handling, review discipline, and scientific memory.
@@ -49,12 +49,18 @@ Comming soon:
 
 ---
 
-## The Founder 
+###<img width="2172" height="724" alt="The-AEther-Flow" src="https://github.com/user-attachments/assets/aac9e81a-321f-4952-9e84-10a8c41555dc" />
+ My Links
 
-<br>
- <a href="https://www.alexomegapy.com" target="_blank"><img width="30" height="30" align="center" src="https://github.com/user-attachments/assets/a8e0ea66-5d8f-43b3-8fff-2c3d74d57f53"></a><b> Alexander Ricciardi</b>
-
-[![GitHub - Omega.py](https://img.shields.io/badge/Omegapy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Omegapy)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@alex.omegapy)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alex-ricciardi)
+<p align="left">
+<a href="https://github.com/AngryOwlAI/"><img width="25" height="25" src="https://github.com/user-attachments/assets/ef169f03-2a25-4737-95e8-9b6a85491c9c" alt="AngryOwlAI logo"><img height="30" src="https://img.shields.io/badge/AngryOwlAI-0D1117?style=for-the-badge" alt="AngryOwlAI GitHub organization"></a>
+<a href="https://www.alexomegapy.com"><img height="30" src="https://raw.githubusercontent.com/Omegapy/My-Academics-Portfolio/main/assets/branding/code-chronicles-omegapy-shield.gif" alt="Code Chronicles | Omegapy"></a>
+<a href="https://medium.com/@alex.omegapy"><img height="30" src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+<a href="https://x.com/AlexOmegapy"><img height="30" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="https://www.youtube.com/@AngryOwl-AI"><img height="30" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://www.facebook.com/profile.php?id=100089638857137"><img height="30" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+<a href="https://linkedin.com/in/alex-ricciardi"><img height="30" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.threads.net/@alexomegapy?hl=en"><img height="30" src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"></a>
+<a href="https://dev.to/alex_ricciardi"><img height="30" src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV.to"></a>
+</p>
 
