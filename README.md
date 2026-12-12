@@ -1,15 +1,19 @@
 <img width="1672" height="941" alt="AngryOwl-space-banne" src="https://github.com/user-attachments/assets/96c1f0ea-9338-4657-9a3f-eb50cce863ca" />
 
-
 [![Founded by](https://img.shields.io/badge/Founded%20by-Alex%20Ricciardi-orange?style=for-the-badge)](https://github.com/Omegapy)
-
-> *Building intelligent solutions that serve people, not the other way around.*
 
 ## About  
 
-**AngryOwl** is a place where humans use the power of AI to advance science and empower humanity.
+> *Building intelligent solutions that serve people, not the other way around.*      
+> The owl watches. The owl learns. The owl builds — with purpose, for the good of all mankind.
+>
+> <img width=10% height=10% alt="AngryOwl" src="https://github.com/user-attachments/assets/69e3a436-64a2-4303-9514-07c85916a891" />
 
-> <img width=5% height=5% alt="owlwe-idle" src="https://github.com/user-attachments/assets/21a6d410-ed59-4e19-83f4-d8385e7615b1" /> The owl watches. The owl learns. The owl builds — with purpose, for the good of all mankind. 
+> <p align="center"> 
+  
+</p>  
+
+
 
 ## Mission <!-- <img width="38.4" height="41.6" alt="owlwe-waiting" align="right" src="https://github.com/user-attachments/assets/04117380-3629-4d7b-8928-8e318b1a4928" /> -->
 
